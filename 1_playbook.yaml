@@ -1,6 +1,6 @@
 - name: ping
-  hosts: localhost
-  connection: localhost
+  hosts: local
+  connection: local
   tasks:  #tasks==module==collections==command la
   - name: ping localhost
-    ansible.builtin.ping:
+    ping:
