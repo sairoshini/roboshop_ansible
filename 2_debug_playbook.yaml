@@ -2,5 +2,5 @@
   hosts: local #ante local grps ni refer chesthundhi
   connection: local
   tasks:
-  - name: debug msg
+- name: debug msg
     ansible.builtin.debug: 
