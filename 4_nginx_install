@@ -6,13 +6,14 @@
     package:   #package ani isthe chalu background lo ansible adhi yum a dnf a ani check chesukuntadhi
       name: nginx
       state: present
-  - name: start nginx
-    service:
-      name: nginx
-      state: started
+  # - name: start nginx
+  #   service:
+  #     name: nginx
+  #     state: started
 
 
 # run chesinapudu error vachindi ante sudo permission ledu ani. 
 # Ansible server nunchi ec2-user tho target server ki connect avuthundhi.
 #Target server lo sudo use chesi root privileges tho Nginx install chesthundhi.
 #Target server lo ec2-user ki sudo permission undali.
+
