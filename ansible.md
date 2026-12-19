@@ -1,0 +1,10 @@
+to comment multiple line ---->  ctrl+/
+run chesina playbook ae same changes yem cheyakunda run chesthe output lo changed: 0 ani vasthundhi.
+ansible 
+========
+servers ni configure cheyatm
+
+terraform
+============
+infra ni configure cheytam
+
