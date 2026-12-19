@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   vars:
-    var1: "hello"         #key value pair la variables ni assign chestharu"
+    var1: "hello"         #key value pair la variables ni assign chestharu
     var2: "world"
   tasks:
   - name: print var values
