@@ -1,7 +1,7 @@
 - name:  overiding
   hosts: local
   connection: local
-  var:
+  vars:
     var1: "100"
   tasks:
   - name: print the vars

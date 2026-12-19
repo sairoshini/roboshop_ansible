@@ -2,9 +2,9 @@
   hosts: local
   connection: local
   vars:
-    var1: "hello"
+    var1: "hello"         #key value pair la variables ni assign chestharu"
     var2: "world"
   tasks:
   - name: print var values
     debug: 
-      msg: "hi {{var1}} , {{var2}}"
+      msg: "hi {{var1}} , {{var2}}"  #var ni {{}} lo rep chestharu " " mandatory kadhu

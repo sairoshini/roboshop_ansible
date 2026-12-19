@@ -8,3 +8,7 @@ terraform
 ============
 infra ni configure cheytam
 
+connection : localhost
+===================
+ichinapudu username password ivalsina avsram ledhu
+
