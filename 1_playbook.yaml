@@ -1,6 +1,6 @@
 - name: ping
   hosts: local   #hosts ante local ane grp ni inventory file lo search chesthundhi
-  #connection: local
+  connection: local
   tasks:  #tasks==module==collections==command la
   - name: ping localhost #Internet networking standards create chesinappudu 127.0.0.0 nunchi 127.255.255.255 varaku IP range ni loopback kosam reserve chesaru.Andhulo 127.0.0.1 ni commonly localhost address ga use chestharu.
-    ping: # ping badulu ansible.builtin.ping: idhi kuda ivochu
+    ping: # ping badulu ansible.builtin.ping: idhi kuda ivochuS
