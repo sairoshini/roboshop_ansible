@@ -1,6 +1,6 @@
 - name: demo on variables
   hosts: local
-  connection:local
+  connection: local
   vars:
     var1: "hello"
     var2: "world"
