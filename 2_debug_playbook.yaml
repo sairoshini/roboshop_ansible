@@ -4,4 +4,4 @@
   tasks:
   - name: debug msg
     ansible.builtin.debug: 
-    msg: "hello world" # ante echo la print chesthundhi
+      msg: "hello world" # ante echo la print chesthundhi
