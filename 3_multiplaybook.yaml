@@ -1,0 +1,18 @@
+- name: play1
+  hosts: local
+  connection: local
+  tasks:
+  - name: play1 task1
+    debug:
+      msg: "play1 task1"
+  - name: play1 task2
+    debug:
+      msg: "play1 task2"
+
+- name: play2
+  hosts: local
+  connection: local
+  tasks: 
+  - name: play2 task1
+    debug:
+      msg: "play2 task1" #" " compulsory kadhu
