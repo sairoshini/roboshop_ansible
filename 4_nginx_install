@@ -6,6 +6,7 @@
     package:   #package ani isthe chalu background lo ansible adhi yum a dnf a ani check chesukuntadhi
       name: nginx
       state: present
+      state: started
 
 
 # run chesinapudu error vachindi ante sudo permission ledu ani. 
