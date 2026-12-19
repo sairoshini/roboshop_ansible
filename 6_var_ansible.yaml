@@ -7,6 +7,9 @@
   - name: print the vars
     debug:
       msg: "hi i got {{var1}}"
+  
   - name: print the var2
+    vars:
+      var2: "1000"
     debug:
       msg: "hi i got {{var2}}"
