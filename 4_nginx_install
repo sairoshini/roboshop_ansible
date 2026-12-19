@@ -6,6 +6,9 @@
     package:   #package ani isthe chalu background lo ansible adhi yum a dnf a ani check chesukuntadhi
       name: nginx
       state: present
+  - name: start nginx
+    service:
+      name: nginx
       state: started
 
 
