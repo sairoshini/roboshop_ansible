@@ -1,0 +1,12 @@
+- name:  overiding
+  hosts: local
+  connection: local
+  var:
+    var1: "100"
+  tasks:
+  - name: print the vars
+    debug:
+      msg: "hi i got {{var1}}"
+  - name: print the var2
+    debug:
+      msg: "hi i got {{var2}}"
