@@ -1,0 +1,14 @@
+- name: username password avi hide  heyataniki use chese variables
+  connection: local
+  hosts: local
+  vars_prompt:
+  - name: username
+    prompt: please enter your username
+    private: false
+  - name: password
+    prompt: please enter password
+    private: True
+  tasks:
+  - name: print confidential info
+    debug:
+      msg: " hello {{ name }}  {{password}}"
