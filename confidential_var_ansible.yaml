@@ -11,4 +11,4 @@
   tasks:
   - name: print confidential info
     debug:
-      msg: " hello {{ name }}  {{password}}"
+      msg: " hello {{ username }}  {{password}}"
