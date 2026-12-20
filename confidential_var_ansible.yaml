@@ -7,7 +7,7 @@
     private: false
   - name: password
     prompt: please enter password
-    private: TRUE
+    private: TRU
   tasks:
   - name: print confidential info
     debug:
