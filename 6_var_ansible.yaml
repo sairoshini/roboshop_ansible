@@ -3,6 +3,7 @@
   connection: local
   vars:
     var1: "100"
+    
   tasks:
   - name: print the vars
     debug:

@@ -1,0 +1,9 @@
+- name: demo on taking loading variable file
+  connection: local
+  hosts: local
+  vars_files:
+  - 7_variables.yaml
+  tasks:
+  - name: print course info
+    debug:
+      msg: "hi {{var1}}  , {{var2}}"
