@@ -1,0 +1,7 @@
+- name : demo on writing variables in inf file
+  connection: local
+  hosts: frontend #inf file lo [frontend:vars] kuda load aythay bcz connection frontend kabatti
+  task:
+  - name: print the variables
+    debug:
+      msg: :how much {{var1}} {{var2}}
