@@ -7,8 +7,8 @@
     private: false
   - name: password
     prompt: please enter password
-    private: True
+    private: TRUE
   tasks:
   - name: print confidential info
     debug:
-      msg: " hello {{ username }}  {{password}}"
+      msg: " hello {{ username }}  {{password}}"  #pyna name lo store ayna variable values
