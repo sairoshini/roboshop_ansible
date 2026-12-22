@@ -29,3 +29,7 @@
   - name: convert to string to int
     debug:
       msg: '{{ duration | int }}'
+
+  - name: convert to string to int
+    debug:
+      msg: '{{ duration | type_debug }}'
