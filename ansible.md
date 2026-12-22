@@ -12,3 +12,9 @@ connection : localhost
 ===================
 ichinapudu username password ivalsina avsram ledhu
 
+special escape chars
+================================
+Normal values → Quotes lekunda rayi.
+{{ variable }} → Double quotes use cheyyi.
+Special escape characters kavali ante → Double quotes use cheyyi.
+
