@@ -7,6 +7,6 @@
       msg: "{{ ansible_facts }}" # ikadai varaku code rastge manaki facts info vasthundhi inkemyna a facts nunchi print cheyali ante kindha code rayali
   - name: print some info
     debug:
-      msg: |
-        OS_Family: {{ ansible_facts['os_family'] }}
+      msg: | # OS_Family: {{ "ansible_facts['os_family']" }} apudu ansible danini string la isthundhi values ivadhu ante os:redhat ala print kadhu malli ikada | pettakapovtam vall error vachindhi
+        OS_Family: {{ ansible_facts['os_family'] }}     
         private_ip: {{ ansible_facts['default_ipv4']['address'] }}
