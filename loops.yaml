@@ -1,0 +1,14 @@
+# just loop keyword
+#loop has item
+# item is a reserved keyword
+- name: loops
+  connection: local
+  hosts: local
+  tasks:
+  - name: print names
+    debug: 
+      msg: "Hi {{ item }}"  #item is reserved keyword
+    loop:
+    - rosh
+    - sai
+    

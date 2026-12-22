@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   vars:
-    course: "AIOps with DevSecOps on AWS" # string
+    course: "AIOps with DevSecOps on AWS" # string == Ansible_unicode
     duration_in_hrs: 150 # number
     is_live_sessions: true # boolean
     topics: # list
