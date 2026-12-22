@@ -9,7 +9,7 @@
   tasks:
   - name: check roboshop user exist or not
     command: id roboshop # Linux command, when there is no ansible module exist
-    register: user_output
+    register: user_output # register ante oka task execute ayyaka vachina result ni variable lo store cheyadam. ante user_output lo a value store aythdhi output dhi
     ignore_errors: true
 
   - name: print the output
@@ -18,4 +18,4 @@
 
   - name: create user
     command: useradd roboshop
-    when: user_output.rc != 0
+    when: user_output.rc != 0 #rc return code ante rc=0 aythe user vunnatu ledhu ante user ni add cheyamani
