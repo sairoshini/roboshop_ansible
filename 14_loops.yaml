@@ -14,4 +14,5 @@
     package:
       name: "{{ item }}" #reserved variable
       state: present
-    loop: {{ packages }} # ikada pacakge define cheyali variable kabatti
+    loop: "{{ packages }}" # ikada pacakge define cheyali variable kabatti, double quotes lekpothe error
+    
