@@ -1,0 +1,17 @@
+- name: install packages
+  hosts: local
+  connection: local
+  #become: yes root ga ne login ayya instance lo
+  vars:
+    packages:
+    - nginx
+    - mysql
+    - git
+    - net-tools
+    - htop
+  tasks:
+  - name: install packages
+    package:
+      name: "{{ item }}" #reserved variable
+      state: present
+    loop: {{ packages }} # ikada pacakge define cheyali variable kabatti
